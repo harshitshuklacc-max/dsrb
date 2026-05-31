@@ -1,0 +1,6 @@
+{
+  "name": "DSRB Marketing Trading",
+  "description": "Enterprise eCommerce and trading platform for DSRB Marketing Trading & Co. Ltd. in Marwahi, Chhattisgarh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
